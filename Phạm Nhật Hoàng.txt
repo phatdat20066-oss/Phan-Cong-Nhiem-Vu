@@ -1,0 +1,5 @@
+Hi Hoàng, tui có tạo 3 repository tương ứng cho 3 phần mà bạn cần push lên nhé:
+1. Word Bài Tập thì bạn push lên tất cả các file mà thầy yêu cầu nộp trên trang course.
+2. Cheet Sheet thì bạn push lên 3 file là chương 2, chương 6&7, chương 9.
+3. Code Bài Tập thì bạn push lên tất cả các file code python mà bạn đã code trong học phần Kỹ Thuật Lập Trình nhé.
+Sau khi bạn push lên thì tôi sẽ check nếu đầy đủ thì tôi sẽ merge vào nhánh main nhé
